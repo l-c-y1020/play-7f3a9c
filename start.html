@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>1 in 100 Billion · 本地版</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; padding: 32px;
+    background: radial-gradient(circle at 50% 18%, #2c2652 0%, #17142c 55%, #0d0b18 100%);
+    color: #f2eefc;
+  }
+  .wrap { width: min(760px, 100%); }
+  h1 { font-size: clamp(28px, 5vw, 44px); text-align: center; margin: 0 0 8px; letter-spacing: .5px; }
+  h1 .num { color: #e2b96b; }
+  .sub { text-align: center; color: #b9b1d6; margin: 0 0 36px; font-size: 15px; letter-spacing: .4px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+  a.card {
+    display: block; text-decoration: none; color: inherit; padding: 22px 20px;
+    border: 1px solid rgba(255,255,255,.12); border-radius: 16px; background: rgba(255,255,255,.05);
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  a.card:hover { transform: translateY(-3px); border-color: #e2b96b; background: rgba(226,185,107,.08); }
+  .tag { display: inline-block; font-size: 12px; padding: 3px 9px; border-radius: 999px;
+         background: rgba(226,185,107,.16); color: #e9c987; margin-bottom: 12px; }
+  .tag.alt { background: rgba(140,170,255,.14); color: #aebfff; }
+  .card h2 { margin: 0 0 8px; font-size: 20px; }
+  .card p { margin: 0; font-size: 13.5px; line-height: 1.7; color: #b9b1d6; }
+  footer { margin-top: 34px; text-align: center; font-size: 12px; color: #7f779a; line-height: 1.9; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><span class="num">1 in&nbsp;</span>100 Billion</h1>
+  <p class="sub">从地球历史上所有人类中抽一张卡 · 本地离线版</p>
+  <div class="cards">
+    <a class="card" href="index.html">
+      <span class="tag">新版</span>
+      <h2>无限领取版</h2>
+      <p>市场把所有卡包摆在一起，随时领取、不限次数；礼物不限量。适合快速开包、收集图鉴。</p>
+    </a>
+    <a class="card" href="original/index.html">
+      <span class="tag alt">原版</span>
+      <h2>原版节奏</h2>
+      <p>市场按时间轮换货架，礼物每日有上限，更接近线上原版的节奏。</p>
+    </a>
+  </div>
+  <footer>
+    游戏内容与卡面 © 2026 100bcards.com · Shenhu Xiaode<br>
+    本副本来自第三方复刻仓库 eric-thy/100bcards，仅供个人离线游玩，请勿二次分发或商用。
+  </footer>
+</div>
+</body>
+</html>
